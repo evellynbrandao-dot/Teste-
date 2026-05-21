@@ -1,0 +1,6 @@
+{
+  "name": "Donkey vs Dragon",
+  "description": "A Pac-Man style game where a brave donkey escapes from an evil dragon in a maze.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
